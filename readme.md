@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 Name:Loganathan
 age:23
 city:Chennai
@@ -7,3 +8,11 @@ i
 1
 work
 I am working for bugfix
+=======
+I am the bugfixer 
+
+
+
+
+
+>>>>>>> feature_1

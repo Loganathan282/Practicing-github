@@ -1,5 +1,9 @@
 hi iam the data ingestion data file in text
+<<<<<<< HEAD
 i modified
 hello sonaali
 i am doin this process
 
+=======
+who
+>>>>>>> feature_1
