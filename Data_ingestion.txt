@@ -3,7 +3,11 @@ hi iam the data ingestion data file in text
 i modified
 hello sonaali
 i am doin this process
+<<<<<<< HEAD
 
 =======
 who
 >>>>>>> feature_1
+=======
+i am the rebase feature
+>>>>>>> rebase_feature
